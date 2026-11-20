@@ -4,7 +4,7 @@ export const producto = {
   nombre: 'ABSORPET', precio: 'S/39.90', video: '/absorpet.mp4',
   distritos: 'San Isidro, Surco, Miraflores, Surquillo y San Borja',
   mensajes: {
-    header: 'Hola, quisiera información para pedir ABSORPET. Mi distrito es: ____.',
+    header: 'Hola, ¿podrían darme información sobre los productos disponibles?',
     hero: 'Hola, vi ABSORPET en la web de One Pet One Health y me interesa pedir una unidad. Mi distrito es: ____.',
     video: 'Hola, vi el video de ABSORPET y quisiera pedir la toalla. Mi distrito es: ____.',
     final: 'Hola, me gustaría coordinar un pedido de ABSORPET. Mi distrito es: ____.',
