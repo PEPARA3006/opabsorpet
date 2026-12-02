@@ -40,7 +40,9 @@ export function Portada() {
       <div className="intro">
         <p className="eyebrow product-name">{producto.nombre}</p>
         <h1 id="titulo-portada">
-          Toalla superabsorbente para <span className="marked">mascotas</span>
+          Una toalla.
+          <br />
+          Diferentes momentos de <span className="marked">cuidado.</span>
         </h1>
         <p className="lead">
           Seca su pelaje después del baño, limpia sus patas al volver del paseo
@@ -50,7 +52,7 @@ export function Portada() {
           <strong className="price">{producto.precio}</strong>
           <a href="#cobertura" className="delivery">
             <Truck size={18} aria-hidden="true" />
-            <span>Delivery gratis<span className="delivery-detail"> en zonas de Lima</span></span>
+            <span>Delivery gratis<span className="delivery-detail"> sujeto a disponibilidad</span></span>
           </a>
         </div>
         <div className="herolinks">
