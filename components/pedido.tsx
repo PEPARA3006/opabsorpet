@@ -8,5 +8,6 @@ export function Pedido({origen, label='Pedir por WhatsApp'}:{origen:keyof typeof
  const dialog=useRef<HTMLDialogElement>(null); const cls=`pedido ${origen}`;
  const body=<><ChatIcon/><span>{label}</span>{origen==='hero' && <ArrowUpRight size={18}/>}</>;
  if(/^\d{8,15}$/.test(WHATSAPP_NUMBER))return <a className={cls} aria-label={label} href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(producto.mensajes[origen])}`} target="_blank" rel="noopener noreferrer">{body}</a>;
+ if(origen==='video')return <><button className={cls} disabled aria-describedby="pedido-no-disponible">{body}</button><small id="pedido-no-disponible">Los pedidos por WhatsApp aún no están habilitados.</small></>;
  return <><button className={cls} aria-label={label} onClick={()=>dialog.current?.showModal()}>{body}</button><dialog ref={dialog} className="notice" aria-label="Pedidos por WhatsApp"><button aria-label="Cerrar" className="close" onClick={()=>dialog.current?.close()}><X/></button><ChatIcon/><h3>Pedidos por WhatsApp</h3><p>Pronto podrás pedir ABSORPET por aquí. El número de atención aún no está configurado.</p><button className="pedido" onClick={()=>dialog.current?.close()}>Volver a la página</button></dialog></>
 }
