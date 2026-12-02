@@ -48,19 +48,23 @@ export function Portada() {
           Seca su pelaje después del baño, limpia sus patas al volver del paseo
           o humedece la toalla para refrescarlo en días de calor.
         </p>
-        <div className="price-row">
-          <strong className="price">{producto.precio}</strong>
+        <div className="offer">
+          <p className="offer-price">
+            <span className="offer-label">Precio</span>
+            <strong className="price">{producto.precio}</strong>
+          </p>
           <a href="#cobertura" className="delivery">
             <Truck size={18} aria-hidden="true" />
-            <span>Delivery gratis<span className="delivery-detail"> sujeto a disponibilidad</span></span>
+            <span>
+              <strong>Delivery gratis</strong>
+              <span className="delivery-detail">Sujeto a disponibilidad</span>
+            </span>
           </a>
         </div>
-        <div className="herolinks">
-          <Pedido origen="hero" />
-          <a href="#video" className="video-link">
-            <Play size={16} aria-hidden="true" /> Ver video
-          </a>
-        </div>
+        <a href="#video" className="video-link">
+          <span className="play-dot"><Play size={14} aria-hidden="true" /></span>
+          Ver uso
+        </a>
       </div>
       <div className="hero-picture">
         <Image
