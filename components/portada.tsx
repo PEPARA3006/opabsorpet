@@ -82,7 +82,7 @@ export function Portada() {
 const beneficios = [
   { icon: Droplets, title: 'Superabsorbente' },
   { icon: RotateCw, title: 'Reutilizable' },
-  { icon: Leaf, title: 'Para tu rutina diaria' },
+  { icon: Leaf, title: 'Uso diario' },
 ]
 
 export function Beneficios() {
