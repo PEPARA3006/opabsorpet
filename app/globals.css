@@ -219,6 +219,7 @@ h3 { font-size: 21px; letter-spacing: -.035em; line-height: 1.3; }
 .cards article:nth-child(2) > svg { background: color-mix(in srgb, var(--leaf) 31%, var(--white)); }
 .cards article:nth-child(3) > svg { background: color-mix(in srgb, var(--orange) 30%, var(--white)); }
 .cards h3 { margin: 13px 0 6px; }
+.paseo-nota { display: block; margin-block-start: .5rem; font-size: .9375rem; line-height: 1.5; }
 .wash { background: color-mix(in srgb, var(--leaf) 12%, var(--paper)); }
 .split { gap: 30px; align-items: center; }
 .split p, .cards p, #cuidado ul { color: var(--muted); }
